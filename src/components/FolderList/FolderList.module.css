@@ -1,0 +1,196 @@
+.folderList {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.addButton {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #F0F0F0;
+  border-radius: 8px;
+  font-size: 20px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addButton:hover {
+  background: #E0E0E0;
+  transform: scale(1.05);
+}
+
+.addForm {
+  background: #FAFAFA;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #88C0FF;
+}
+
+.colorPicker {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.colorOption {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.colorOption:hover {
+  transform: scale(1.1);
+}
+
+.colorOption.selected {
+  border-color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.saveButton {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: linear-gradient(135deg, #A8D8FF 0%, #88C0FF 100%);
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.saveButton:hover {
+  box-shadow: 0 2px 8px rgba(136, 192, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.folders {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.folder {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: none;
+  background: #FAFAFA;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.folder:hover {
+  background: #F0F0F0;
+  transform: translateX(4px);
+}
+
+.folder.active {
+  background: linear-gradient(135deg, #E8F4FF 0%, #D8EAFF 100%);
+  box-shadow: 0 2px 8px rgba(136, 192, 255, 0.2);
+}
+
+.folderIcon {
+  font-size: 18px;
+}
+
+.folderColor {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.folderName {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+.deleteButton {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.folder:hover .deleteButton {
+  opacity: 1;
+}
+
+.deleteButton:hover {
+  background: #FFE0E0;
+  color: #FF6B6B;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .folderList {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .colorPicker {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+  }
+}
